@@ -1,0 +1,21 @@
+{
+  "name": "secure-vote-contracts",
+  "version": "1.0.0",
+  "description": "Smart contracts for SecureVote blockchain voting system",
+  "main": "index.js",
+  "scripts": {
+    "compile": "hardhat compile",
+    "deploy": "hardhat run scripts/deploy.js",
+    "test": "hardhat test"
+  },
+  "dependencies": {
+    "@openzeppelin/contracts": "^4.9.6",
+    "dotenv": "^17.2.3",
+    "hardhat": "^2.17.0"
+  },
+  "devDependencies": {
+    "@nomicfoundation/hardhat-toolbox": "^2.0.0",
+    "chai": "^4.3.7",
+    "ethers": "^5.7.2"
+  }
+}

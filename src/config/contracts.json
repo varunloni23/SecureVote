@@ -1,0 +1,14 @@
+{
+  "network": "amoy",
+  "chainId": 80002,
+  "rpcUrl": "https://rpc-amoy.polygon.technology",
+  "blockExplorer": "https://amoy.polygonscan.com",
+  "currency": "MATIC",
+  "contracts": {
+    "SecureVoteToken": "0x5Bb675606a02F24589689c1D195A939472A9Fa29",
+    "ProjectRegistry": "0xC8A9f7f404934AB7E8243f2dce7e6704E7876535",
+    "UniqueSecureVoteNFT": "0x80D8df3332BBC8D0049549a27aB7C413bC7507aB",
+    "PaymentDistributor": "0x05F3e1d6aDCc1FF7dE9C970CD384832a0EfBAc7b",
+    "VerificationOracle": "0xFa76A301e7814b0431d2c197545000D22D864F0F"
+  }
+}
